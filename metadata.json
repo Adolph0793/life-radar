@@ -1,0 +1,6 @@
+{
+  "name": "LifeRadar",
+  "description": "An intelligent, privacy-first personal life management system for tasks, forget-prevention radar, daily command center, habits, goals, and AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
